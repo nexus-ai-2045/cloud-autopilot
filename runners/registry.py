@@ -76,8 +76,20 @@ def colab_run(job, base_dir: Path, ident) -> int:
     return proc.returncode
 
 
+def free_api_run(job, base_dir: Path, ident) -> int:
+    from runners.free_api.run import run_job
+
+    return run_job(job, base_dir, ident)
+
+
 RUNNERS = {
     "local": local_run,
     "kaggle": kaggle_run,
     "colab": colab_run,
+    "groq": free_api_run,
+    "nvidia": free_api_run,
+    "cloudflare": free_api_run,
+    "cerebras": free_api_run,
+    "openrouter-free": free_api_run,
+    "github-models": free_api_run,
 }
