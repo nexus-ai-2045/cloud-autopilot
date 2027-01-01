@@ -48,8 +48,9 @@ python autopilot.py queue
 # 3. Kaggle で実走 (要: kaggle CLI + ~/.kaggle/kaggle.json。runners/kaggle/README.md 参照)
 python autopilot.py run jobs/sim-smoke/job.json
 
-# 状態確認 / テスト
+# 状態確認 / 環境診断 / テスト
 python autopilot.py status
+python autopilot.py doctor
 python -m pytest tests/ -q
 #   Windows で tmp 権限エラーが出る場合:
 #   python -m pytest tests -q -p no:cacheprovider --basetemp=./.pytest-tmp
@@ -101,7 +102,7 @@ flowchart LR
 | フィールド | 意味 |
 |---|---|
 | `name` | ジョブ名。Kaggle では kernel slug にもなる |
-| `runner` | `kaggle` / `colab` / `local` |
+| `runner` | `kaggle` / `colab` / `local` / `groq` / `nvidia` / `cloudflare` / `cerebras` / `openrouter-free` / `github-models` |
 | `identity` | **config.local.json のエイリアス名** (実アカウント名は書かない)。必須 |
 | `entrypoint` | manifest からの相対パスで実行対象。**kaggle では `main.py` を含む dir 指定が必須** (local は dir / ファイルどちらも可) |
 | `gpu` | GPU 割当を要求するか |

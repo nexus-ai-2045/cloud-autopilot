@@ -11,8 +11,18 @@ import json
 from dataclasses import dataclass
 from pathlib import Path
 
-# この repo の実行環境は 3 つだけ (責務: シミュレーターを無料枠クラウドで回す)
-VALID_RUNNERS = {"colab", "kaggle", "local"}
+# この repo の実行環境 (無料枠クラウド / ローカル。有料前提の gcloud 等は責務外)
+VALID_RUNNERS = {
+    "colab",
+    "kaggle",
+    "local",
+    "groq",
+    "nvidia",
+    "cloudflare",
+    "cerebras",
+    "openrouter-free",
+    "github-models",
+}
 
 
 class ManifestError(ValueError):

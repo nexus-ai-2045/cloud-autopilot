@@ -1,8 +1,14 @@
 {
-  "_readme": "cp config.example.json config.local.json して、自分のアカウント名を記入する。config.local.json は gitignore 済みで commit されない。manifest の identity フィールドにはここのエイリアス名 (kaggle-main 等) を書く。",
+  "_readme": "cp config.example.json config.local.json して、自分のアカウント名を記入する。config.local.json は gitignore 済みで commit されない。manifest の identity フィールドにはここのエイリアス名 (kaggle-main 等) を書く。APIキーはここに書かず環境変数で渡す。",
   "identities": {
     "kaggle-main": {"runner": "kaggle", "account": "your-kaggle-username"},
     "colab-main": {"runner": "colab", "account": "your-colab-address@example.com"},
+    "groq-free": {"runner": "groq", "account": "your-groq-label"},
+    "nvidia-free": {"runner": "nvidia", "account": "your-nvidia-label"},
+    "cloudflare-free": {"runner": "cloudflare", "account": "your-cloudflare-account-id"},
+    "cerebras-free": {"runner": "cerebras", "account": "your-cerebras-label"},
+    "openrouter-free": {"runner": "openrouter-free", "account": "your-openrouter-label"},
+    "github-models": {"runner": "github-models", "account": "your-github-models-label"},
     "local": {"runner": "local", "account": "local"}
   }
 }
