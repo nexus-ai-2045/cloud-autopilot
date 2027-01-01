@@ -2,6 +2,8 @@
 
 # 公開準備状況
 
+> 2026-12-22 から、このリポジトリでは repo-preflight を使っていません。以下は当時の記録です。
+
 - HEAD: `main` (fresh history。PR #1〜#5 merge 済み)
 - 確認日時: `2026-08-29`
 - 判定: `ready_for_public_review`
